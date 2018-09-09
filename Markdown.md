@@ -1,0 +1,2 @@
+[Markdown Here Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet)
+[Original Markdown spec](https://daringfireball.net/projects/markdown/)
