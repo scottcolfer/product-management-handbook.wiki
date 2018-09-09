@@ -1,0 +1,1 @@
+[Minimal is a Jekyll theme for GitHub Pages](https://github.com/pages-themes/minimal)
